@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One-Button Commute | Routes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="logo">🚇 One-Button Commute</div>
+    <nav class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="routes.html" class="active">Routes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="community.html">Community</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span class="theme-icon">🌙</span>
+        </button>
+        <div class="auth-section" id="authSection">
+            <button class="btn btn-primary" id="signInBtn">Sign In</button>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span class="hamburger"></span>
+        </button>
+    </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="routes.html" class="active">Routes</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="community.html">Community</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+
+<section class="section">
+    <h2 class="section-title">Available Routes (Ghaziabad & Delhi NCR)</h2>
+    <p class="section-subtitle">Choose the best route for your commute</p>
+
+    <!-- Search and Filter Section -->
+    <div class="route-controls">
+        <div class="search-container">
+            <input type="text" id="routeSearch" placeholder="🔍 Search by station name..." class="search-input">
+        </div>
+        <div class="filter-container">
+            <button class="filter-btn" data-filter="all">All Routes</button>
+            <button class="filter-btn" data-filter="low-stress">Low Stress</button>
+            <button class="filter-btn" data-filter="fast">Fastest</button>
+            <button class="filter-btn" data-filter="cheap">Cheapest</button>
+        </div>
+        <button class="btn btn-secondary compare-btn" id="compareBtn" disabled>Compare Selected (0)</button>
+    </div>
+
+    <div class="route-grid" id="routeGrid">
+        <div class="route-card" data-stress="low" data-time="32" data-cost="40" data-route-name="Vaishali Rajiv Chowk">
+            <input type="checkbox" class="route-checkbox" data-route-id="A">
+            <div class="route-badge">A</div>
+            <h3>Vaishali ➜ Rajiv Chowk</h3>
+            <div class="route-info">
+                <div class="route-metric"><span>⏱ Time</span><span>32 min</span></div>
+                <div class="route-metric"><span>💰 Cost</span><span>₹40</span></div>
+                <div class="route-metric"><span>🚇 Line</span><span>Blue</span></div>
+                <div class="route-metric"><span>😌 Stress</span><span>Low</span></div>
+            </div>
+            <button class="route-btn route-select" data-route="A" data-original="Select Route">Select Route</button>
+        </div>
+        <div class="route-card" data-stress="medium" data-time="35" data-cost="50" data-route-name="Kaushambi Connaught Place">
+            <input type="checkbox" class="route-checkbox" data-route-id="B">
+            <div class="route-badge">B</div>
+            <h3>Kaushambi ➜ Connaught Place</h3>
+            <div class="route-info">
+                <div class="route-metric"><span>⏱ Time</span><span>35 min</span></div>
+                <div class="route-metric"><span>💰 Cost</span><span>₹50</span></div>
+                <div class="route-metric"><span>🚇 Line</span><span>Blue + Yellow</span></div>
+                <div class="route-metric"><span>😐 Stress</span><span>Medium</span></div>
+            </div>
+            <button class="route-btn route-select" data-route="B" data-original="Select Route">Select Route</button>
+        </div>
+        <div class="route-card" data-stress="high" data-time="41" data-cost="25" data-route-name="Indirapuram New Delhi">
+            <input type="checkbox" class="route-checkbox" data-route-id="C">
+            <div class="route-badge">C</div>
+            <h3>Indirapuram ➜ New Delhi</h3>
+            <div class="route-info">
+                <div class="route-metric"><span>⏱ Time</span><span>41 min</span></div>
+                <div class="route-metric"><span>💰 Cost</span><span>₹25</span></div>
+                <div class="route-metric"><span>🚍 Mode</span><span>Bus + Metro</span></div>
+                <div class="route-metric"><span>😰 Stress</span><span>High</span></div>
+            </div>
+            <button class="route-btn route-select" data-route="C" data-original="Select Route">Select Route</button>
+        </div>
+        <div class="route-card" data-stress="low" data-time="28" data-cost="35" data-route-name="Anand Vihar Kashmere Gate">
+            <input type="checkbox" class="route-checkbox" data-route-id="D">
+            <div class="route-badge">D</div>
+            <h3>Anand Vihar ➜ Kashmere Gate</h3>
+            <div class="route-info">
+                <div class="route-metric"><span>⏱ Time</span><span>28 min</span></div>
+                <div class="route-metric"><span>💰 Cost</span><span>₹35</span></div>
+                <div class="route-metric"><span>🚇 Line</span><span>Blue</span></div>
+                <div class="route-metric"><span>😌 Stress</span><span>Low</span></div>
+            </div>
+            <button class="route-btn route-select" data-route="D" data-original="Select Route">Select Route</button>
+        </div>
+        <div class="route-card" data-stress="medium" data-time="45" data-cost="55" data-route-name="Dilshad Garden Central Secretariat">
+            <input type="checkbox" class="route-checkbox" data-route-id="E">
+            <div class="route-badge">E</div>
+            <h3>Dilshad Garden ➜ Central Secretariat</h3>
+            <div class="route-info">
+                <div class="route-metric"><span>⏱ Time</span><span>45 min</span></div>
+                <div class="route-metric"><span>💰 Cost</span><span>₹55</span></div>
+                <div class="route-metric"><span>🚇 Line</span><span>Red + Yellow</span></div>
+                <div class="route-metric"><span>😐 Stress</span><span>Medium</span></div>
+            </div>
+            <button class="route-btn route-select" data-route="E" data-original="Select Route">Select Route</button>
+        </div>
+        <div class="route-card" data-stress="high" data-time="52" data-cost="60" data-route-name="Raj Bagh Dwarka Sector 21">
+            <input type="checkbox" class="route-checkbox" data-route-id="F">
+            <div class="route-badge">F</div>
+            <h3>Raj Bagh ➜ Dwarka Sector 21</h3>
+            <div class="route-info">
+                <div class="route-metric"><span>⏱ Time</span><span>52 min</span></div>
+                <div class="route-metric"><span>💰 Cost</span><span>₹60</span></div>
+                <div class="route-metric"><span>🚇 Line</span><span>Blue + Orange</span></div>
+                <div class="route-metric"><span>😰 Stress</span><span>High</span></div>
+            </div>
+            <button class="route-btn route-select" data-route="F" data-original="Select Route">Select Route</button>
+        </div>
+    </div>
+</section>
+
+<!-- Compare Modal -->
+<div class="modal" id="compareModal">
+    <div class="modal-content modal-large">
+        <div class="modal-header">
+            <h2>Compare Routes</h2>
+            <button class="modal-close" id="compareModalClose">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="compare-container" id="compareContainer">
+                <!-- Comparison content will be injected here -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 One-Button Commute • Prototype Concept</p>
+</footer>
+
+<!-- Auth Modal -->
+<div class="modal" id="authModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 id="modalTitle">Sign In</h2>
+            <button class="modal-close" id="modalClose">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div id="signInForm" class="auth-form">
+                <input type="email" id="signInEmail" placeholder="Email" required>
+                <input type="password" id="signInPassword" placeholder="Password" required>
+                <button class="btn btn-primary btn-full" id="signInSubmit">Sign In</button>
+                <p class="auth-switch">Don't have an account? <a href="#" id="switchToSignUp">Sign Up</a></p>
+            </div>
+            <div id="signUpForm" class="auth-form" style="display: none;">
+                <input type="text" id="signUpName" placeholder="Full Name" required>
+                <input type="email" id="signUpEmail" placeholder="Email" required>
+                <input type="password" id="signUpPassword" placeholder="Password" required>
+                <button class="btn btn-primary btn-full" id="signUpSubmit">Sign Up</button>
+                <p class="auth-switch">Already have an account? <a href="#" id="switchToSignIn">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Tour Overlay -->
+<div class="tour-overlay" id="tourOverlay">
+    <div class="tour-spotlight" id="tourSpotlight"></div>
+    <div class="tour-tooltip" id="tourTooltip">
+        <div class="tour-content">
+            <h3 id="tourTitle"></h3>
+            <p id="tourDescription"></p>
+            <div class="tour-actions">
+                <button class="btn btn-secondary" id="tourSkip">Skip Tour</button>
+                <button class="btn btn-primary" id="tourNext">Next</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

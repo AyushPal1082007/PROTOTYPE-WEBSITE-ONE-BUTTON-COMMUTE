@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One-Button Commute | Feedback</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="logo">🚇 One-Button Commute</div>
+    <nav class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="routes.html">Routes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="community.html">Community</a>
+        <a href="feedback.html" class="active">Feedback</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span class="theme-icon">🌙</span>
+        </button>
+        <div class="auth-section" id="authSection">
+            <button class="btn btn-primary" id="signInBtn">Sign In</button>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span class="hamburger"></span>
+        </button>
+    </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="routes.html">Routes</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="community.html">Community</a>
+    <a href="feedback.html" class="active">Feedback</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+
+<section class="section">
+    <h2 class="section-title">Commuter Feedback</h2>
+    <p class="section-subtitle">See what our community members are saying</p>
+    <div class="feedback-grid">
+        <div class="feedback-card">
+            <div class="feedback-user">
+                <div class="avatar-sm">A</div>
+                <div>
+                    <h4>Ayush Pal</h4>
+                    <span>Vaishali ➜ Noida Sec-62</span>
+                </div>
+            </div>
+            <div class="rating">⭐ ⭐ ⭐ ⭐ ⭐</div>
+            <p>Saved 15 min daily. Best smart route planning!</p>
+        </div>
+        <div class="feedback-card">
+            <div class="feedback-user">
+                <div class="avatar-sm">D</div>
+                <div>
+                    <h4>Dhaneswar Kesarwani</h4>
+                    <span>Ghaziabad ➜ Rajiv Chowk</span>
+                </div>
+            </div>
+            <div class="rating">⭐ ⭐ ⭐ ⭐</div>
+            <p>Traffic alerts helped avoid delays. Very useful.</p>
+        </div>
+        <div class="feedback-card">
+            <div class="feedback-user">
+                <div class="avatar-sm">D</div>
+                <div>
+                    <h4>Divya Tripathi</h4>
+                    <span>Indirapuram ➜ New Delhi</span>
+                </div>
+            </div>
+            <div class="rating">⭐ ⭐ ⭐ ⭐ ⭐</div>
+            <p>Serenity score is genius — avoids crowded coaches.</p>
+        </div>
+        <div class="feedback-card">
+            <div class="feedback-user">
+                <div class="avatar-sm">R</div>
+                <div>
+                    <h4>Rahul Sharma</h4>
+                    <span>Anand Vihar ➜ Connaught Place</span>
+                </div>
+            </div>
+            <div class="rating">⭐ ⭐ ⭐ ⭐ ⭐</div>
+            <p>The peak hour predictions are incredibly accurate. Helps me plan my day better!</p>
+        </div>
+        <div class="feedback-card">
+            <div class="feedback-user">
+                <div class="avatar-sm">P</div>
+                <div>
+                    <h4>Priya Singh</h4>
+                    <span>Dilshad Garden ➜ Rajiv Chowk</span>
+                </div>
+            </div>
+            <div class="rating">⭐ ⭐ ⭐ ⭐</div>
+            <p>Great app! Cost optimization feature saved me ₹200 last week.</p>
+        </div>
+        <div class="feedback-card">
+            <div class="feedback-user">
+                <div class="avatar-sm">M</div>
+                <div>
+                    <h4>Mohit Kumar</h4>
+                    <span>Kaushambi ➜ Central Secretariat</span>
+                </div>
+            </div>
+            <div class="rating">⭐ ⭐ ⭐ ⭐ ⭐</div>
+            <p>Real-time notifications are a lifesaver. Never late to work anymore!</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 One-Button Commute • Prototype Concept</p>
+</footer>
+
+<!-- Auth Modal -->
+<div class="modal" id="authModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 id="modalTitle">Sign In</h2>
+            <button class="modal-close" id="modalClose">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div id="signInForm" class="auth-form">
+                <input type="email" id="signInEmail" placeholder="Email" required>
+                <input type="password" id="signInPassword" placeholder="Password" required>
+                <button class="btn btn-primary btn-full" id="signInSubmit">Sign In</button>
+                <p class="auth-switch">Don't have an account? <a href="#" id="switchToSignUp">Sign Up</a></p>
+            </div>
+            <div id="signUpForm" class="auth-form" style="display: none;">
+                <input type="text" id="signUpName" placeholder="Full Name" required>
+                <input type="email" id="signUpEmail" placeholder="Email" required>
+                <input type="password" id="signUpPassword" placeholder="Password" required>
+                <button class="btn btn-primary btn-full" id="signUpSubmit">Sign Up</button>
+                <p class="auth-switch">Already have an account? <a href="#" id="switchToSignIn">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

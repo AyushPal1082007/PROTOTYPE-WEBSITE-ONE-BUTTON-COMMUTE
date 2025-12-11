@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One-Button Commute | Notifications</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="logo">🚇 One-Button Commute</div>
+    <nav class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="routes.html">Routes</a>
+        <a href="notifications.html" class="active">Notifications</a>
+        <a href="community.html">Community</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span class="theme-icon">🌙</span>
+        </button>
+        <div class="auth-section" id="authSection">
+            <button class="btn btn-primary" id="signInBtn">Sign In</button>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span class="hamburger"></span>
+        </button>
+    </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="routes.html">Routes</a>
+    <a href="notifications.html" class="active">Notifications</a>
+    <a href="community.html">Community</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+
+<section class="section">
+    <h2 class="section-title">Notifications & Alerts</h2>
+    <p class="section-subtitle">Never miss important travel updates</p>
+
+    <div class="notifications-container">
+        <div class="notification">
+            <div class="notification-icon">🔔</div>
+            <div>
+                <h4>Blue Line Delay</h4>
+                <p>Minor signal issue near Yamuna Bank</p>
+                <div class="notification-time">7 min ago</div>
+            </div>
+        </div>
+        <div class="notification">
+            <div class="notification-icon">🚧</div>
+            <div>
+                <h4>Construction Advisory</h4>
+                <p>Traffic diversion near Kaushambi ISBT</p>
+                <div class="notification-time">25 min ago</div>
+            </div>
+        </div>
+        <div class="notification">
+            <div class="notification-icon">💡</div>
+            <div>
+                <h4>Best Time to Travel</h4>
+                <p>6:45 AM recommended for least crowd</p>
+                <div class="notification-time">Today</div>
+            </div>
+        </div>
+        <div class="notification">
+            <div class="notification-icon">⚠️</div>
+            <div>
+                <h4>Red Line Alert</h4>
+                <p>Expected 10 min delay due to technical maintenance</p>
+                <div class="notification-time">1 hour ago</div>
+            </div>
+        </div>
+        <div class="notification">
+            <div class="notification-icon">✅</div>
+            <div>
+                <h4>Service Resumed</h4>
+                <p>Yellow Line running normally after brief interruption</p>
+                <div class="notification-time">2 hours ago</div>
+            </div>
+        </div>
+        <div class="notification">
+            <div class="notification-icon">🌧️</div>
+            <div>
+                <h4>Weather Update</h4>
+                <p>Heavy rain expected. Plan extra travel time</p>
+                <div class="notification-time">3 hours ago</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 One-Button Commute • Prototype Concept</p>
+</footer>
+
+<!-- Auth Modal -->
+<div class="modal" id="authModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 id="modalTitle">Sign In</h2>
+            <button class="modal-close" id="modalClose">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div id="signInForm" class="auth-form">
+                <input type="email" id="signInEmail" placeholder="Email" required>
+                <input type="password" id="signInPassword" placeholder="Password" required>
+                <button class="btn btn-primary btn-full" id="signInSubmit">Sign In</button>
+                <p class="auth-switch">Don't have an account? <a href="#" id="switchToSignUp">Sign Up</a></p>
+            </div>
+            <div id="signUpForm" class="auth-form" style="display: none;">
+                <input type="text" id="signUpName" placeholder="Full Name" required>
+                <input type="email" id="signUpEmail" placeholder="Email" required>
+                <input type="password" id="signUpPassword" placeholder="Password" required>
+                <button class="btn btn-primary btn-full" id="signUpSubmit">Sign Up</button>
+                <p class="auth-switch">Already have an account? <a href="#" id="switchToSignIn">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
